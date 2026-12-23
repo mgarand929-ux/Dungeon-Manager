@@ -1,0 +1,6 @@
+Final-Project-Save.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
