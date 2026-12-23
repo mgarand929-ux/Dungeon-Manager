@@ -138,14 +138,14 @@ def exploreDungeon(hero):
         print("You decide to leave the chest alone.")
 
 def saveGame(hero, hero_class,Inventory):
-    with open("C:\\Users\\Michael Garand\\Final-Project-Save.txt", "a") as save_file:
+    with open("Final-Project-Save.txt", "a") as save_file:
         save_file.write(f"{hero.name},{hero_class},{hero.health},{hero.attack_power},{hero.defense}\n")
         for item in Inventory:
             save_file.write(f"{item}\n")
         save_file.write("-------------\n") #separator for different saves
 
 def loadGame():
-    with open("C:\\Users\\Michael Garand\\Final-Project-Save.txt", "r") as save_file:
+    with open("Final-Project-Save.txt", "r") as save_file:
         print("------------------------")
         for line in save_file:
             if "," in line:
